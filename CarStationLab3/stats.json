@@ -1,0 +1,19 @@
+{
+  "SEED": 42,
+  "TOTAL": 35,
+  "REJECTED": 5,
+  "ELECTRIC": 15,
+  "GAS": 15,
+  "PEOPLE": 15,
+  "ROBOTS": 15,
+  "DINING": 16,
+  "NOT_DINING": 14,
+  "DINING_BY": {
+    "PEOPLE": 8,
+    "ROBOTS": 8
+  },
+  "CONSUMPTION": {
+    "ELECTRIC": 445,
+    "GAS": 460
+  }
+}
